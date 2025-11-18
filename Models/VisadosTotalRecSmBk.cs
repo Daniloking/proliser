@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace proliser.Models;
+
+public partial class VisadosTotalRecSmBk
+{
+    public string? PrvNombre { get; set; }
+
+    public string? Codigo { get; set; }
+
+    public double? BaseImponible { get; set; }
+
+    public string Tipo { get; set; } = null!;
+
+    public int? Sm { get; set; }
+}

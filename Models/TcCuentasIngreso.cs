@@ -1,0 +1,13 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace proliser.Models;
+
+public partial class TcCuentasIngreso
+{
+    public int CiClave { get; set; }
+
+    public string? CiNumero { get; set; }
+
+    public string? CiDescripcion { get; set; }
+}

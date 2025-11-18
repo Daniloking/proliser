@@ -1,0 +1,25 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace proliser.Models;
+
+public partial class TmpCartaMaterialSeguridad
+{
+    public int IdTmpMaterialSeguridad { get; set; }
+
+    public string? CodigoEmpleado { get; set; }
+
+    public int? ClaveEmpleado { get; set; }
+
+    public string? NombreEmpleado { get; set; }
+
+    public string? ApellidosEmpleado { get; set; }
+
+    public string? DescripcionMaterial { get; set; }
+
+    public string? MotivoEntrega { get; set; }
+
+    public DateTime? FechaEntrega { get; set; }
+
+    public string? Usuario { get; set; }
+}
